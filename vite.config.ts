@@ -5,7 +5,7 @@ import { defineConfig } from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/Syphillis-Sites/',
+    base: '/Syphilis-Sites/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
